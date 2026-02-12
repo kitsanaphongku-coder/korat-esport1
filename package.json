@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "echo 'Verifying app directory...' && ls -la app/ && echo 'Directory verified!'",
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
